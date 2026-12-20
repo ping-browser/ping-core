@@ -1,3 +1,7 @@
+> [!NOTE]
+> **Ping Browser, IWBDC edition.** This is the code of our entry to the Indian Web Browser Development Challenge (IWBDC), built on Brave, an open-source browser based on Chromium. This edition is no longer supported. Today's Ping Browser is a separate product, built directly on Chromium. Our history: https://ping-browser.com/history
+
+---
 
 ## Install prerequisites
 
